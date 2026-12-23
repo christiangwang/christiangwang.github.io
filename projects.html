@@ -46,9 +46,7 @@
 
       <div class="project">
         <h2 class="project-title">Hierarchical Risk Parity</h2>
-        <p>Implemented hierarchical risk parity (HRP), a portfolio method that groups stocks by how they move together and then splits risk between the groups, in Python, and checked it against PyPortfolioOpt. I then tested it on 36 US stocks with a monthly walk-forward backtest over 2019–2026, after trading costs, against equal weighting, inverse volatility and Markowitz minimum variance.</p>
-
-        <p>HRP cut volatility by about 12% and clearly beat minimum variance, but equal weighting delivered higher risk-adjusted returns, and simple inverse-volatility weighting matched HRP's risk reduction without needing the clustering.</p>
+        <p>Implemented hierarchical risk parity (HRP), a portfolio method that groups stocks by how they move together and then splits risk between the groups, in Python, and checked it against PyPortfolioOpt.</p>
 
         <img class="media" src="hrp-heatmap.jpg" alt="Correlation heatmap of 36 stocks, in alphabetical order and then sorted by HRP's clusters, showing six sector blocks" loading="lazy" width="1800" height="800">
         <p class="caption">The same correlations before and after HRP's sorting. It recovered six sectors from price movements alone.</p>
